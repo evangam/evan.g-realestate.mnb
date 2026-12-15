@@ -48,7 +48,7 @@
   :root{--bg:#f7f7f4;--bg-elev:#fff;--ink:#202421;--ink-mid:#5e6761;--ink-low:#737a75;--gold:#667b70;--gold-soft:#52675c;--line:#e3e5e0}
   body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink)}
   header{padding:0;background:rgba(247,247,244,.96);border-bottom:1px solid var(--line)}
-  header .wrap{max-width:1280px;height:100px;display:flex;align-items:center;justify-content:space-between}header .wrap:before{content:'';display:block;width:210px;height:66px;background:url('/eg-logo.png') left center/contain no-repeat}
+  header .wrap{max-width:1280px;height:100px;display:flex;align-items:center;justify-content:space-between}header .wrap:before{display:none}
   .back{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#505a54}
   .back:hover,a:hover{color:#52675c}
   h1{font-family:Manrope,sans-serif;font-weight:500;letter-spacing:-.045em}
@@ -58,7 +58,15 @@
   footer{border-color:#e3e5e0}
   @media(max-width:600px){header .wrap{height:78px}}
 
-</style>
+
+/* Compact personal brand lockup — derived from the primary EG mark */
+.brand-lockup{display:inline-flex;align-items:center;gap:13px;color:#222925;text-decoration:none;flex:0 0 auto;min-width:0;}
+.brand-monogram{font-family:Georgia,'Times New Roman',serif;font-size:43px;line-height:.88;letter-spacing:-.09em;font-weight:400;color:#222925;white-space:nowrap;}
+.brand-monogram span{margin-left:3px;}
+.brand-rule{width:1px;height:39px;background:#92958f;display:block;flex:0 0 1px;}
+.brand-name{font-family:'DM Sans',Arial,sans-serif;font-size:10px;line-height:1.65;letter-spacing:.22em;font-weight:600;color:#343a35;white-space:nowrap;}
+@media(max-width:480px){.brand-lockup{gap:9px}.brand-monogram{font-size:36px}.brand-rule{height:32px}.brand-name{font-size:8px;letter-spacing:.17em}}
+\nheader .wrap{gap:24px}\n</style>
 </head>
 <body>
 
