@@ -479,6 +479,30 @@
     .hero{height:82vh;min-height:610px;padding-bottom:48px;}
     section:not(.hero){scroll-margin-top:78px;}
   }
+
+  /* Property presentation: consistent square image windows and aligned cards */
+  .nav-logo-link{display:none!important}
+  .nav{grid-template-columns:auto 1fr!important}
+  .nav-name-center{justify-self:start!important}
+  .nav-personal-logo{width:210px;max-height:66px}
+  .prop-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+  .prop-card{height:100%;display:flex;flex-direction:column;border-radius:3px;box-shadow:none}
+  .prop-card:hover{transform:translateY(-3px);box-shadow:0 18px 38px -30px rgba(25,35,29,.35)}
+  .prop-img-wrap{aspect-ratio:1/1!important;flex:0 0 auto}
+  .prop-img-wrap img{object-fit:cover;object-position:center}
+  .prop-body{padding:21px 22px 24px;display:flex;flex:1;flex-direction:column}
+  .prop-addr{font-family:Manrope,sans-serif;font-size:16px;font-weight:650;line-height:1.4;min-height:2.8em}
+  .prop-price{margin-top:9px;color:#667b70;font-size:13px}
+  .prop-price strong{color:#52675c;font-style:normal;font-weight:600}
+  .prop-meta{margin-top:auto;padding-top:15px;gap:16px;font-size:12px}
+  .prop-tag{background:rgba(34,41,37,.9);color:#fff;border:0;border-radius:2px;letter-spacing:.09em;text-transform:uppercase;font-size:9px;padding:8px 11px}
+  .prop-tag.sold{color:#fff}
+  #sold .prop-grid .prop-card:first-child .prop-img-wrap{aspect-ratio:1/1!important}
+  .proof-card{border-radius:3px!important}
+  @media(min-width:901px) and (max-width:1180px){.prop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+  @media(max-width:900px){.prop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.nav{grid-template-columns:1fr auto!important}.nav-name-center{justify-self:start}.nav-personal-logo{width:164px;max-height:54px}}
+  @media(max-width:600px){.prop-grid{grid-template-columns:1fr;gap:18px}.prop-img-wrap{aspect-ratio:1/1!important}.prop-body{padding:18px 19px 20px}}
+
 </style>
 </head>
 <body>
