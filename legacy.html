@@ -75,10 +75,10 @@
   }
   .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 40px;max-width:var(--max);margin:0 auto;}
   .nav-logo-link{display:flex;align-items:center;text-decoration:none;color:inherit;flex-shrink:0;}
-  .nav-logo{height:auto;max-height:40px;width:auto;max-width:200px;display:block;}
-  .nav-name-center{flex:1;display:flex;align-items:center;justify-content:center;padding:0 16px;min-width:0;overflow:hidden;}
+  .nav-logo{display:none;}
+  .nav-name-center{display:flex;align-items:center;justify-content:flex-start;padding:0;min-width:0;overflow:hidden;flex:0 0 auto;}
   .nav-personal-logo-link{display:flex;align-items:center;max-width:100%;}
-  .nav-personal-logo{height:auto;max-height:56px;width:auto;max-width:100%;display:block;}
+  .nav-personal-logo{height:auto;max-height:88px;width:176px;max-width:100%;display:block;}
   .nav-links{display:flex;gap:32px;list-style:none;margin:0;padding:0;font-size:14px;flex-shrink:0;}
   .nav-links a{text-decoration:none;color:var(--ink-mid);transition:color .2s;}
   .nav-links a:hover{color:var(--ink);}
@@ -106,15 +106,15 @@
   @media(max-width:860px){
     .nav-links{display:none;}
     .wrap{padding:0 22px;}
-    .nav{padding:14px 22px;gap:10px;}
+    .nav{padding:7px 22px;gap:10px;}
     .nav-toggle{display:block;}
-    .nav-logo{max-height:28px;max-width:90px;}
-    .nav-personal-logo{max-height:38px;}
+    .nav-logo{display:none;}
+    .nav-personal-logo{width:136px;max-height:68px;}
     .nav-name-center{padding:0 6px;}
     .nav-cta{padding:9px 13px;font-size:12px;}
   }
   @media(max-width:400px){
-    .nav-personal-logo{max-height:32px;}
+    .nav-personal-logo{width:124px;max-height:62px;}
   }
 
   /* ---------- Hero ---------- */
