@@ -438,6 +438,47 @@
     .section-head{margin-bottom:32px;}
     .contact-card{padding:22px 18px;}
   }
+
+  /* Unified visual system — aligned with the homepage */
+  :root{
+    --bg:#f7f7f4;--bg-elev:#fff;--bg-elev-2:#eef0eb;
+    --ink:#202421;--ink-mid:#5e6761;--ink-low:#737a75;
+    --gold:#667b70;--gold-soft:#52675c;
+    --line:#e3e5e0;--line-strong:#d4d9d2;
+    --r-lg:4px;--r-md:3px;--r-full:2px;--max:1280px;
+  }
+  body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;}
+  h1,h2,h3{font-family:'Manrope',sans-serif;letter-spacing:-.045em;}
+  header{background:rgba(247,247,244,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+  .nav{height:100px;padding:0 48px;max-width:1280px;gap:28px;}
+  .nav-name-center{flex:0 0 auto;}
+  .nav-personal-logo{width:210px;max-height:66px;object-fit:contain;object-position:left center;}
+  .nav-links{gap:28px;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;}
+  .nav-links a{color:#505a54;}
+  .nav-links a:hover{color:var(--gold);}
+  .nav-cta{background:#222925;color:#fff;border-radius:2px;padding:13px 19px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;}
+  .nav-cta:hover{box-shadow:none;transform:translateY(-1px);}
+  .nav-toggle{color:var(--ink);}
+  .nav-mobile-panel{background:var(--bg);border-color:var(--line);}
+  .nav-mobile-panel li a{color:var(--ink);}
+  .hero{min-height:690px;height:78vh;max-height:860px;padding-bottom:70px;}
+  .hero::before{background:linear-gradient(90deg,rgba(17,25,21,.72),rgba(17,25,21,.22) 72%),linear-gradient(0deg,rgba(17,25,21,.5),transparent 55%);}
+  .hero h1{font-family:Manrope,sans-serif;font-weight:500;letter-spacing:-.065em;line-height:.99;}
+  .section-head{max-width:760px;margin-bottom:42px;}
+  .section-head h2{font-family:Manrope,sans-serif;font-weight:500;letter-spacing:-.055em;}
+  section:not(.hero){scroll-margin-top:100px;}
+  #testimonials{background:#222925;}
+  #testimonials::before{background:radial-gradient(circle,rgba(102,123,112,.18),transparent 68%);}
+  #testimonials .section-head .eyebrow{color:#b8c7bd;}
+  .contact-card,.sold-card,.listing-card,.testi-card{border-radius:3px;}
+  @media(max-width:900px){
+    .nav{height:78px;padding:0 22px;gap:12px;}
+    .nav-personal-logo{width:164px;max-height:54px;}
+    .nav-links{display:none;}
+    .nav-cta{font-size:9px;padding:11px 12px;}
+    .hero{height:82vh;min-height:610px;padding-bottom:48px;}
+    section:not(.hero){scroll-margin-top:78px;}
+  }
 </style>
 </head>
 <body>
