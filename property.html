@@ -44,10 +44,22 @@ header{position:sticky;top:0;z-index:20;background:rgba(250,250,248,.86);backdro
   .pill.outline{background:transparent;color:#222925;border:1px solid #d4d9d2}
   @media(max-width:850px){.nav{height:78px}.brand .eg{max-width:164px;max-height:54px}.gallery{border-radius:2px}}
 
-</style>
+
+/* Compact personal brand lockup — derived from the primary EG mark */
+.brand-lockup{display:inline-flex;align-items:center;gap:13px;color:#222925;text-decoration:none;flex:0 0 auto;min-width:0;}
+.brand-monogram{font-family:Georgia,'Times New Roman',serif;font-size:43px;line-height:.88;letter-spacing:-.09em;font-weight:400;color:#222925;white-space:nowrap;}
+.brand-monogram span{margin-left:3px;}
+.brand-rule{width:1px;height:39px;background:#92958f;display:block;flex:0 0 1px;}
+.brand-name{font-family:'DM Sans',Arial,sans-serif;font-size:10px;line-height:1.65;letter-spacing:.22em;font-weight:600;color:#343a35;white-space:nowrap;}
+@media(max-width:480px){.brand-lockup{gap:9px}.brand-monogram{font-size:36px}.brand-rule{height:32px}.brand-name{font-size:8px;letter-spacing:.17em}}
+\n.brand-lockup{margin-right:12px}\n</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="/"><img class="eg" src="/eg-logo.png" alt="Evan Gamkrelidze"></a><div class="nav-actions"><a class="text-link" href="/#listings">Back to properties</a><a class="text-link" href="tel:0402466066">0402 466 066</a><a class="pill" href="#enquire">Request an inspection</a></div></div></header>
+<header><div class="wrap nav"><a class="brand-lockup" href="/" aria-label="Evan Gamkrelidze — Home">
+  <span class="brand-monogram" aria-hidden="true">E<span>G</span></span>
+  <span class="brand-rule" aria-hidden="true"></span>
+  <span class="brand-name">EVAN<br>GAMKRELIDZE</span>
+</a><div class="nav-actions"><a class="text-link" href="/#listings">Back to properties</a><a class="text-link" href="tel:0402466066">0402 466 066</a><a class="pill" href="#enquire">Request an inspection</a></div></div></header>
 <main id="app"><div class="loading">Loading property…</div></main>
 <div class="lightbox" id="lightbox"><button class="close" aria-label="Close">×</button><button class="prev" aria-label="Previous">‹</button><img id="lightboxImage" alt=""><button class="next" aria-label="Next">›</button></div>
 <div class="mobile-bar"><a class="pill outline" href="tel:0402466066">Call Evan</a><a class="pill" href="#enquire">Enquire</a></div>
