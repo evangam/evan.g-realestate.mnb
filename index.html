@@ -48,6 +48,19 @@ header{height:100px;position:sticky}.links{gap:25px}.links a{transition:color .2
 @media(max-width:850px){header{height:78px}.links{gap:0}.links a:not(.cta){display:none}.menu-toggle{display:flex;justify-self:end}.mobile-menu{position:absolute;top:100%;left:0;right:0;padding:10px 22px 18px;background:rgba(247,247,244,.98);border-bottom:1px solid var(--line);box-shadow:0 18px 28px -24px rgba(20,30,24,.35);flex-direction:column;gap:0}.mobile-menu.open{display:flex}.mobile-menu a{padding:15px 2px;text-decoration:none;border-bottom:1px solid var(--line);font-size:13px;font-weight:600;letter-spacing:.04em}.mobile-menu a:last-child{border:0}.hero{height:82vh;min-height:610px;background-position:58% center}.intro,.expertise,.results{scroll-margin-top:78px}.result-card{min-height:280px}.contact-actions{gap:12px}.footer-legal span:last-child{margin-top:16px}}
 @media(prefers-reduced-motion:reduce){.hero,.result-card img,.links a{transition:none!important}}
 
+
+header{height:100px;position:sticky}.links{gap:25px}.links a{transition:color .2s ease,background .2s ease}.links .cta{padding:14px 21px}
+.menu-toggle{display:none;border:1px solid var(--line);background:transparent;width:44px;height:44px;align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}
+.menu-toggle span{display:block;width:17px;height:1.5px;background:var(--ink);transition:transform .2s}.mobile-menu{display:none}
+.hero{min-height:720px;height:min(82vh,900px);background-position:center 48%}.hero-inner{padding-top:112px;padding-bottom:92px}.hero h1{max-width:820px}
+.intro,.expertise,.results{scroll-margin-top:100px}.expertise{background:#fbfbf9}.expert{border-right-color:#e6e8e3}.local{background:#eef0eb}.local-photo{background-position:center 52%}
+.result-card{min-height:320px}.result-card:focus-visible,.btn:focus-visible,.links a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.contact-actions{display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:28px}.contact .btn{margin-top:0}
+.contact-phone{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid #aab6ad;padding:12px 0}
+.footer-legal{padding-top:16px;font-size:10px}.footer-legal span:last-child{display:flex;gap:20px}.footer-legal a{color:rgba(255,255,255,.7);text-decoration:none}
+@media(max-width:850px){header{height:78px}.links{gap:0}.links a:not(.cta){display:none}.menu-toggle{display:flex;justify-self:end}.mobile-menu{position:absolute;top:100%;left:0;right:0;padding:10px 22px 18px;background:rgba(247,247,244,.98);border-bottom:1px solid var(--line);box-shadow:0 18px 28px -24px rgba(20,30,24,.35);flex-direction:column;gap:0}.mobile-menu.open{display:flex}.mobile-menu a{padding:15px 2px;text-decoration:none;border-bottom:1px solid var(--line);font-size:13px;font-weight:600;letter-spacing:.04em}.mobile-menu a:last-child{border:0}.hero{height:82vh;min-height:610px;background-position:58% center}.intro,.expertise,.results{scroll-margin-top:78px}.result-card{min-height:280px}.contact-actions{gap:12px}.footer-legal span:last-child{margin-top:16px}}
+@media(prefers-reduced-motion:reduce){.hero,.result-card img,.links a{transition:none!important}}
+
 </style></head><body>
 <header><div class="wrap nav">
 <a class="personal" href="/" aria-label="Evan Gamkrelidze home"><img src="/eg-logo.png" alt="Evan Gamkrelidze"></a>
